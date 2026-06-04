@@ -1,14 +1,13 @@
 # Wello Frontend
 
-Mental health companion app built with React, TypeScript, and Tailwind CSS.
+Mental health companion app built with Next.js, TypeScript, and Tailwind CSS.
 
 ## Tech Stack
 
-- **React 19** + **TypeScript**
-- **Vite** — build tool & dev server
-- **Tailwind CSS v3** — utility-first styling
+- **Next.js 16** — React framework with App Router & SSR
+- **React 19** + **TypeScript 6**
+- **Tailwind CSS v4** — utility-first styling (CSS-based config)
 - **Zustand v5** — global state management
-- **React Router DOM v7** — client-side routing
 - **Axios** — HTTP client with auth interceptors
 
 ## Getting Started
@@ -24,34 +23,37 @@ Mental health companion app built with React, TypeScript, and Tailwind CSS.
 npm install
 
 # Copy environment variables
-cp .env.example .env
+cp .env.example .env.local
 
 # Start development server
 npm run dev
 ```
 
-App runs at `http://localhost:5173`
+App runs at `http://localhost:3000`
 
 ### Scripts
 
 | Command | Description |
 |---------|-------------|
 | `npm run dev` | Start dev server |
-| `npm run build` | Type-check + production build |
-| `npm run preview` | Preview production build |
+| `npm run build` | Production build |
+| `npm run start` | Start production server |
 | `npm run lint` | Run ESLint |
 
 ## Project Structure
 
 ```
 src/
+├── app/
+│   ├── layout.tsx     # Root layout (Navbar + main wrapper)
+│   ├── page.tsx       # Home page
+│   ├── not-found.tsx  # 404 page
+│   └── globals.css    # Tailwind base styles + theme
 ├── components/
-│   ├── layout/        # Layout, Navbar
+│   ├── layout/        # Navbar
 │   └── ui/            # Reusable UI components (Button, etc.)
 ├── hooks/             # Custom React hooks
 ├── lib/               # Axios instance & config
-├── pages/             # Page-level components
-├── routes/            # Route definitions
 ├── store/             # Zustand global stores
 │   ├── authStore.ts   # Auth state (persisted)
 │   └── uiStore.ts     # UI state (sidebar, toasts)
@@ -62,7 +64,7 @@ src/
 
 | Variable | Description | Default |
 |----------|-------------|---------|
-| `VITE_API_URL` | Backend API base URL | `http://localhost:8000/api` |
+| `NEXT_PUBLIC_API_URL` | Backend API base URL | `http://localhost:8000/api` |
 
 ## State Management
 

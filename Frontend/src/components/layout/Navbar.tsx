@@ -1,4 +1,6 @@
-import { Link } from 'react-router-dom'
+'use client'
+
+import Link from 'next/link'
 import { useAuthStore } from '@/store/authStore'
 
 const Navbar = () => {
@@ -7,7 +9,7 @@ const Navbar = () => {
   return (
     <nav className="bg-white border-b border-gray-200 px-6 py-4">
       <div className="max-w-7xl mx-auto flex items-center justify-between">
-        <Link to="/" className="text-xl font-bold text-primary-600">
+        <Link href="/" className="text-xl font-bold text-primary-600">
           Wello
         </Link>
         <div className="flex items-center gap-4">
@@ -23,7 +25,7 @@ const Navbar = () => {
             </>
           ) : (
             <Link
-              to="/login"
+              href="/login"
               className="bg-primary-600 hover:bg-primary-700 text-white text-sm font-medium py-2 px-4 rounded-lg transition-colors"
             >
               Sign In

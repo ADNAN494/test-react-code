@@ -1,27 +1,28 @@
 # Wello Frontend — TODO
 
 ## Setup & Configuration
-- [x] Vite + React + TypeScript scaffold
-- [x] Tailwind CSS configuration
-- [x] Zustand global state setup
-- [x] React Router DOM routing
+- [x] Next.js 16 + React 19 + TypeScript 6 scaffold
+- [x] Tailwind CSS v4 configuration (CSS-based theme)
+- [x] Zustand v5 global state setup
 - [x] Axios with auth interceptors
 - [x] Path alias `@/` → `src/`
-- [ ] Add `.env` with real API URL
-- [ ] Set up ESLint + Prettier rules
+- [x] Next.js App Router structure (`src/app/`)
+- [ ] Add `.env.local` with real API URL
+- [ ] Set up Prettier rules
 
 ## Authentication
-- [ ] Login API integration
+- [ ] Login page & API integration
 - [ ] Register page & API integration
 - [ ] Forgot password flow
 - [ ] Token refresh logic
-- [ ] Protected route guard (redirect if not authenticated)
+- [ ] Protected route middleware (Next.js `middleware.ts`)
 - [ ] Persist auth state on page refresh (already wired, test it)
 
 ## Pages
-- [ ] Dashboard page
-- [ ] Profile page
-- [ ] Settings page
+- [ ] Dashboard page (`src/app/dashboard/page.tsx`)
+- [ ] Profile page (`src/app/profile/page.tsx`)
+- [ ] Settings page (`src/app/settings/page.tsx`)
+- [ ] Login page (`src/app/login/page.tsx`)
 - [ ] Onboarding flow
 
 ## Components
@@ -44,7 +45,7 @@
 - [ ] Loading states for async actions
 
 ## Testing
-- [ ] Set up Vitest
+- [ ] Set up Jest / Vitest
 - [ ] Unit tests for Zustand stores
 - [ ] Component tests with React Testing Library
 - [ ] E2E tests with Playwright (optional)
